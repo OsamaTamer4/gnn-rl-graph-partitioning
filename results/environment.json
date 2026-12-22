@@ -1,0 +1,75 @@
+{
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "networkx": "3.7",
+  "numpy": "2.5.3",
+  "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "workers": 2,
+  "total_wall_time_s": 3836.647921562195,
+  "quick": false,
+  "config": {
+    "hidden": 32,
+    "layers": 3,
+    "lr": 0.0003,
+    "gap_lr": 0.001,
+    "gap_beta": 1.0,
+    "eps": 0.05,
+    "lam": 1.0,
+    "train_ks": [
+      2,
+      4
+    ],
+    "batch_graphs": 16,
+    "iterations": 600,
+    "n_min": 30,
+    "n_max": 60,
+    "reward_scale": 10.0,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "minibatches": 4,
+    "epochs": 3,
+    "clip": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "val_every": 25,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_set_seed": 12345,
+    "methods": {
+      "gnn_ppo": {
+        "policy": "gnn"
+      },
+      "mlp_ppo": {
+        "policy": "mlp"
+      },
+      "gnn_ppo_1layer": {
+        "policy": "gnn",
+        "layers": 1
+      }
+    },
+    "lambda_sweep": {
+      "eps": 0.3,
+      "lams": [
+        0.0,
+        0.5,
+        2.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "train_ks": [
+        2
+      ]
+    }
+  }
+}

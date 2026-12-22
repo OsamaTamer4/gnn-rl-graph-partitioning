@@ -1,0 +1,8 @@
+torch>=2.2          # CPU build is enough; tested with 2.16
+networkx>=3.2       # tested with 3.7
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+pyyaml>=6.0
+pymetis>=2023.1     # METIS baseline

@@ -1,0 +1,729 @@
+Training 29 jobs on 2 workers ...
+  [gnn_ppo s1] it   25  train cut 0.241 imb 0.067  val 0.3941 (best 0.3941)  19s
+  [gnn_ppo s0] it   25  train cut 0.385 imb 0.120  val 0.3920 (best 0.3920)  21s
+  [gnn_ppo s1] it   50  train cut 0.394 imb 0.059  val 0.3782 (best 0.3782)  37s
+  [gnn_ppo s0] it   50  train cut 0.367 imb 0.091  val 0.3377 (best 0.3377)  40s
+  [gnn_ppo s1] it   75  train cut 0.287 imb 0.091  val 0.2870 (best 0.2870)  56s
+  [gnn_ppo s0] it   75  train cut 0.135 imb 0.055  val 0.2832 (best 0.2832)  61s
+  [gnn_ppo s1] it  100  train cut 0.301 imb 0.100  val 0.2736 (best 0.2736)  75s
+  [gnn_ppo s0] it  100  train cut 0.249 imb 0.125  val 0.2768 (best 0.2768)  77s
+  [gnn_ppo s1] it  125  train cut 0.124 imb 0.071  val 0.2661 (best 0.2661)  95s
+  [gnn_ppo s0] it  125  train cut 0.133 imb 0.051  val 0.2554 (best 0.2554)  96s
+  [gnn_ppo s0] it  150  train cut 0.109 imb 0.050  val 0.2537 (best 0.2537)  114s
+  [gnn_ppo s1] it  150  train cut 0.274 imb 0.077  val 0.2520 (best 0.2520)  116s
+  [gnn_ppo s0] it  175  train cut 0.129 imb 0.058  val 0.2449 (best 0.2449)  133s
+  [gnn_ppo s1] it  175  train cut 0.308 imb 0.053  val 0.2417 (best 0.2417)  134s
+  [gnn_ppo s1] it  200  train cut 0.104 imb 0.076  val 0.2373 (best 0.2373)  149s
+  [gnn_ppo s0] it  200  train cut 0.270 imb 0.106  val 0.2333 (best 0.2333)  149s
+  [gnn_ppo s1] it  225  train cut 0.290 imb 0.128  val 0.2543 (best 0.2373)  166s
+  [gnn_ppo s0] it  225  train cut 0.122 imb 0.042  val 0.2256 (best 0.2256)  170s
+  [gnn_ppo s0] it  250  train cut 0.289 imb 0.125  val 0.2204 (best 0.2204)  185s
+  [gnn_ppo s1] it  250  train cut 0.132 imb 0.063  val 0.2385 (best 0.2373)  189s
+  [gnn_ppo s0] it  275  train cut 0.254 imb 0.071  val 0.2231 (best 0.2204)  205s
+  [gnn_ppo s1] it  275  train cut 0.237 imb 0.073  val 0.2434 (best 0.2373)  208s
+  [gnn_ppo s0] it  300  train cut 0.076 imb 0.042  val 0.2449 (best 0.2204)  226s
+  [gnn_ppo s1] it  300  train cut 0.274 imb 0.061  val 0.2381 (best 0.2373)  228s
+  [gnn_ppo s1] it  325  train cut 0.262 imb 0.111  val 0.2321 (best 0.2321)  245s
+  [gnn_ppo s0] it  325  train cut 0.232 imb 0.071  val 0.2283 (best 0.2204)  247s
+  [gnn_ppo s1] it  350  train cut 0.268 imb 0.111  val 0.2342 (best 0.2321)  264s
+  [gnn_ppo s0] it  350  train cut 0.102 imb 0.031  val 0.2171 (best 0.2171)  268s
+  [gnn_ppo s1] it  375  train cut 0.259 imb 0.125  val 0.2206 (best 0.2206)  281s
+  [gnn_ppo s0] it  375  train cut 0.287 imb 0.071  val 0.2209 (best 0.2171)  283s
+  [gnn_ppo s0] it  400  train cut 0.293 imb 0.059  val 0.2304 (best 0.2171)  298s
+  [gnn_ppo s1] it  400  train cut 0.121 imb 0.041  val 0.2278 (best 0.2206)  298s
+  [gnn_ppo s1] it  425  train cut 0.116 imb 0.032  val 0.2188 (best 0.2188)  313s
+  [gnn_ppo s0] it  425  train cut 0.195 imb 0.101  val 0.2131 (best 0.2131)  315s
+  [gnn_ppo s1] it  450  train cut 0.269 imb 0.067  val 0.2230 (best 0.2188)  332s
+  [gnn_ppo s0] it  450  train cut 0.253 imb 0.091  val 0.2080 (best 0.2080)  335s
+  [gnn_ppo s1] it  475  train cut 0.244 imb 0.073  val 0.2158 (best 0.2158)  353s
+  [gnn_ppo s0] it  475  train cut 0.244 imb 0.085  val 0.2060 (best 0.2060)  354s
+  [gnn_ppo s0] it  500  train cut 0.232 imb 0.073  val 0.2196 (best 0.2060)  370s
+  [gnn_ppo s1] it  500  train cut 0.141 imb 0.035  val 0.2108 (best 0.2108)  372s
+  [gnn_ppo s0] it  525  train cut 0.103 imb 0.030  val 0.2236 (best 0.2060)  385s
+  [gnn_ppo s1] it  525  train cut 0.214 imb 0.106  val 0.2170 (best 0.2108)  388s
+  [gnn_ppo s0] it  550  train cut 0.230 imb 0.067  val 0.2148 (best 0.2060)  405s
+  [gnn_ppo s1] it  550  train cut 0.115 imb 0.020  val 0.2178 (best 0.2108)  406s
+  [gnn_ppo s0] it  575  train cut 0.222 imb 0.130  val 0.2198 (best 0.2060)  421s
+  [gnn_ppo s1] it  575  train cut 0.247 imb 0.061  val 0.2202 (best 0.2108)  427s
+  [gnn_ppo s0] it  600  train cut 0.133 imb 0.023  val 0.2109 (best 0.2060)  436s
+  [gnn_ppo s1] it  600  train cut 0.242 imb 0.161  val 0.2369 (best 0.2108)  446s
+  finished gnn_ppo seed 0 (train 436s, total elapsed 473s)
+  finished gnn_ppo seed 1 (train 446s, total elapsed 485s)
+  [gnn_ppo s2] it   25  train cut 0.459 imb 0.067  val 0.3941 (best 0.3941)  17s
+  [gnn_ppo s3] it   25  train cut 0.183 imb 0.059  val 0.3941 (best 0.3941)  18s
+  [gnn_ppo s2] it   50  train cut 0.354 imb 0.091  val 0.3313 (best 0.3313)  39s
+  [gnn_ppo s3] it   50  train cut 0.185 imb 0.097  val 0.3829 (best 0.3829)  38s
+  [gnn_ppo s2] it   75  train cut 0.157 imb 0.062  val 0.2691 (best 0.2691)  57s
+  [gnn_ppo s3] it   75  train cut 0.140 imb 0.061  val 0.2952 (best 0.2952)  57s
+  [gnn_ppo s2] it  100  train cut 0.228 imb 0.143  val 0.2545 (best 0.2545)  78s
+  [gnn_ppo s3] it  100  train cut 0.111 imb 0.065  val 0.2807 (best 0.2807)  78s
+  [gnn_ppo s2] it  125  train cut 0.148 imb 0.052  val 0.2564 (best 0.2545)  99s
+  [gnn_ppo s3] it  125  train cut 0.279 imb 0.071  val 0.2512 (best 0.2512)  95s
+  [gnn_ppo s2] it  150  train cut 0.085 imb 0.057  val 0.2710 (best 0.2545)  118s
+  [gnn_ppo s3] it  150  train cut 0.114 imb 0.048  val 0.2423 (best 0.2423)  114s
+  [gnn_ppo s2] it  175  train cut 0.238 imb 0.067  val 0.2358 (best 0.2358)  138s
+  [gnn_ppo s3] it  175  train cut 0.157 imb 0.048  val 0.2456 (best 0.2423)  132s
+  [gnn_ppo s2] it  200  train cut 0.100 imb 0.067  val 0.2435 (best 0.2358)  155s
+  [gnn_ppo s3] it  200  train cut 0.070 imb 0.053  val 0.2340 (best 0.2340)  149s
+  [gnn_ppo s2] it  225  train cut 0.090 imb 0.034  val 0.2308 (best 0.2308)  177s
+  [gnn_ppo s3] it  225  train cut 0.199 imb 0.120  val 0.2272 (best 0.2272)  170s
+  [gnn_ppo s2] it  250  train cut 0.122 imb 0.063  val 0.2320 (best 0.2308)  195s
+  [gnn_ppo s3] it  250  train cut 0.231 imb 0.085  val 0.2268 (best 0.2268)  189s
+  [gnn_ppo s2] it  275  train cut 0.242 imb 0.161  val 0.2347 (best 0.2308)  213s
+  [gnn_ppo s3] it  275  train cut 0.241 imb 0.100  val 0.2250 (best 0.2250)  210s
+  [gnn_ppo s2] it  300  train cut 0.203 imb 0.143  val 0.2271 (best 0.2271)  231s
+  [gnn_ppo s3] it  300  train cut 0.272 imb 0.059  val 0.2159 (best 0.2159)  232s
+  [gnn_ppo s2] it  325  train cut 0.332 imb 0.095  val 0.2269 (best 0.2269)  247s
+  [gnn_ppo s3] it  325  train cut 0.108 imb 0.028  val 0.2149 (best 0.2149)  250s
+  [gnn_ppo s2] it  350  train cut 0.088 imb 0.030  val 0.2275 (best 0.2269)  265s
+  [gnn_ppo s3] it  350  train cut 0.242 imb 0.057  val 0.2333 (best 0.2149)  270s
+  [gnn_ppo s2] it  375  train cut 0.069 imb 0.041  val 0.2274 (best 0.2269)  286s
+  [gnn_ppo s3] it  375  train cut 0.104 imb 0.048  val 0.2309 (best 0.2149)  287s
+  [gnn_ppo s2] it  400  train cut 0.234 imb 0.128  val 0.2105 (best 0.2105)  306s
+  [gnn_ppo s3] it  400  train cut 0.215 imb 0.091  val 0.2169 (best 0.2149)  312s
+  [gnn_ppo s2] it  425  train cut 0.107 imb 0.042  val 0.2184 (best 0.2105)  325s
+  [gnn_ppo s3] it  425  train cut 0.232 imb 0.100  val 0.2250 (best 0.2149)  333s
+  [gnn_ppo s2] it  450  train cut 0.102 imb 0.035  val 0.2196 (best 0.2105)  345s
+  [gnn_ppo s3] it  450  train cut 0.153 imb 0.024  val 0.2148 (best 0.2148)  352s
+  [gnn_ppo s2] it  475  train cut 0.233 imb 0.128  val 0.2126 (best 0.2105)  368s
+  [gnn_ppo s3] it  475  train cut 0.225 imb 0.111  val 0.2066 (best 0.2066)  373s
+  [gnn_ppo s2] it  500  train cut 0.149 imb 0.033  val 0.2086 (best 0.2086)  388s
+  [gnn_ppo s2] it  525  train cut 0.249 imb 0.059  val 0.2231 (best 0.2086)  403s
+  [gnn_ppo s3] it  500  train cut 0.239 imb 0.100  val 0.2147 (best 0.2066)  396s
+  [gnn_ppo s2] it  550  train cut 0.229 imb 0.143  val 0.2049 (best 0.2049)  418s
+  [gnn_ppo s3] it  525  train cut 0.197 imb 0.077  val 0.2121 (best 0.2066)  417s
+  [gnn_ppo s2] it  575  train cut 0.099 imb 0.025  val 0.2251 (best 0.2049)  436s
+  [gnn_ppo s3] it  550  train cut 0.125 imb 0.031  val 0.2156 (best 0.2066)  435s
+  [gnn_ppo s2] it  600  train cut 0.147 imb 0.034  val 0.2090 (best 0.2049)  455s
+  [gnn_ppo s3] it  575  train cut 0.293 imb 0.053  val 0.2194 (best 0.2066)  453s
+  [gnn_ppo s3] it  600  train cut 0.156 imb 0.031  val 0.2048 (best 0.2048)  474s
+  finished gnn_ppo seed 2 (train 455s, total elapsed 963s)
+  [gnn_ppo s4] it   25  train cut 0.424 imb 0.057  val 0.3941 (best 0.3941)  19s
+  finished gnn_ppo seed 3 (train 474s, total elapsed 995s)
+  [mlp_ppo s0] it   25  train cut 0.705 imb 0.120  val 0.3941 (best 0.3941)  2s
+  [mlp_ppo s0] it   50  train cut 0.415 imb 0.091  val 0.3941 (best 0.3941)  5s
+  [gnn_ppo s4] it   50  train cut 0.383 imb 0.125  val 0.3888 (best 0.3888)  40s
+  [mlp_ppo s0] it   75  train cut 0.186 imb 0.059  val 0.3789 (best 0.3789)  8s
+  [mlp_ppo s0] it  100  train cut 0.341 imb 0.125  val 0.3555 (best 0.3555)  10s
+  [mlp_ppo s0] it  125  train cut 0.159 imb 0.059  val 0.3506 (best 0.3506)  13s
+  [mlp_ppo s0] it  150  train cut 0.164 imb 0.055  val 0.3468 (best 0.3468)  15s
+  [mlp_ppo s0] it  175  train cut 0.153 imb 0.065  val 0.3408 (best 0.3408)  18s
+  [mlp_ppo s0] it  200  train cut 0.326 imb 0.106  val 0.3341 (best 0.3341)  20s
+  [mlp_ppo s0] it  225  train cut 0.140 imb 0.045  val 0.3202 (best 0.3202)  23s
+  [mlp_ppo s0] it  250  train cut 0.315 imb 0.125  val 0.3032 (best 0.3032)  25s
+  [gnn_ppo s4] it   75  train cut 0.305 imb 0.111  val 0.2799 (best 0.2799)  59s
+  [mlp_ppo s0] it  275  train cut 0.296 imb 0.071  val 0.2792 (best 0.2792)  27s
+  [mlp_ppo s0] it  300  train cut 0.116 imb 0.054  val 0.2816 (best 0.2792)  30s
+  [mlp_ppo s0] it  325  train cut 0.304 imb 0.071  val 0.3023 (best 0.2792)  33s
+  [mlp_ppo s0] it  350  train cut 0.117 imb 0.085  val 0.2930 (best 0.2792)  35s
+  [mlp_ppo s0] it  375  train cut 0.301 imb 0.071  val 0.2893 (best 0.2792)  38s
+  [mlp_ppo s0] it  400  train cut 0.311 imb 0.059  val 0.3043 (best 0.2792)  40s
+  [mlp_ppo s0] it  425  train cut 0.219 imb 0.106  val 0.2858 (best 0.2792)  43s
+  [mlp_ppo s0] it  450  train cut 0.298 imb 0.091  val 0.2859 (best 0.2792)  45s
+  [gnn_ppo s4] it  100  train cut 0.120 imb 0.040  val 0.2728 (best 0.2728)  79s
+  [mlp_ppo s0] it  475  train cut 0.312 imb 0.085  val 0.2887 (best 0.2792)  48s
+  [mlp_ppo s0] it  500  train cut 0.275 imb 0.073  val 0.2850 (best 0.2792)  50s
+  [mlp_ppo s0] it  525  train cut 0.122 imb 0.043  val 0.2738 (best 0.2738)  53s
+  [mlp_ppo s0] it  550  train cut 0.268 imb 0.067  val 0.2854 (best 0.2738)  55s
+  [mlp_ppo s0] it  575  train cut 0.270 imb 0.130  val 0.2746 (best 0.2738)  58s
+  [mlp_ppo s0] it  600  train cut 0.115 imb 0.036  val 0.2870 (best 0.2738)  60s
+  [gnn_ppo s4] it  125  train cut 0.093 imb 0.080  val 0.2583 (best 0.2583)  95s
+  finished mlp_ppo seed 0 (train 60s, total elapsed 1068s)
+  [mlp_ppo s1] it   25  train cut 0.426 imb 0.056  val 0.3941 (best 0.3941)  2s
+  [mlp_ppo s1] it   50  train cut 0.453 imb 0.059  val 0.3941 (best 0.3941)  5s
+  [mlp_ppo s1] it   75  train cut 0.364 imb 0.091  val 0.3622 (best 0.3622)  7s
+  [mlp_ppo s1] it  100  train cut 0.349 imb 0.100  val 0.3499 (best 0.3499)  10s
+  [gnn_ppo s4] it  150  train cut 0.145 imb 0.056  val 0.2407 (best 0.2407)  115s
+  [mlp_ppo s1] it  125  train cut 0.183 imb 0.077  val 0.3408 (best 0.3408)  12s
+  [mlp_ppo s1] it  150  train cut 0.337 imb 0.077  val 0.3419 (best 0.3408)  15s
+  [mlp_ppo s1] it  175  train cut 0.399 imb 0.053  val 0.3422 (best 0.3408)  18s
+  [mlp_ppo s1] it  200  train cut 0.127 imb 0.091  val 0.3220 (best 0.3220)  20s
+  [mlp_ppo s1] it  225  train cut 0.334 imb 0.128  val 0.3159 (best 0.3159)  23s
+  [mlp_ppo s1] it  250  train cut 0.131 imb 0.070  val 0.3157 (best 0.3157)  26s
+  [mlp_ppo s1] it  275  train cut 0.294 imb 0.073  val 0.3131 (best 0.3131)  28s
+  [gnn_ppo s4] it  175  train cut 0.124 imb 0.059  val 0.2429 (best 0.2407)  134s
+  [mlp_ppo s1] it  300  train cut 0.345 imb 0.061  val 0.3159 (best 0.3131)  31s
+  [mlp_ppo s1] it  325  train cut 0.294 imb 0.111  val 0.3040 (best 0.3040)  34s
+  [mlp_ppo s1] it  350  train cut 0.285 imb 0.111  val 0.2949 (best 0.2949)  36s
+  [mlp_ppo s1] it  375  train cut 0.304 imb 0.125  val 0.3026 (best 0.2949)  38s
+  [mlp_ppo s1] it  400  train cut 0.147 imb 0.054  val 0.2845 (best 0.2845)  41s
+  [mlp_ppo s1] it  425  train cut 0.131 imb 0.054  val 0.2718 (best 0.2718)  44s
+  [mlp_ppo s1] it  450  train cut 0.319 imb 0.067  val 0.2820 (best 0.2718)  46s
+  [gnn_ppo s4] it  200  train cut 0.110 imb 0.047  val 0.2410 (best 0.2407)  154s
+  [mlp_ppo s1] it  475  train cut 0.284 imb 0.073  val 0.2843 (best 0.2718)  49s
+  [mlp_ppo s1] it  500  train cut 0.097 imb 0.053  val 0.2763 (best 0.2718)  52s
+  [mlp_ppo s1] it  525  train cut 0.262 imb 0.106  val 0.2789 (best 0.2718)  54s
+  [mlp_ppo s1] it  550  train cut 0.094 imb 0.085  val 0.2818 (best 0.2718)  57s
+  [mlp_ppo s1] it  575  train cut 0.277 imb 0.061  val 0.2757 (best 0.2718)  60s
+  [mlp_ppo s1] it  600  train cut 0.242 imb 0.161  val 0.2597 (best 0.2597)  63s
+  [gnn_ppo s4] it  225  train cut 0.275 imb 0.116  val 0.2417 (best 0.2407)  172s
+  finished mlp_ppo seed 1 (train 63s, total elapsed 1146s)
+  [mlp_ppo s2] it   25  train cut 0.684 imb 0.067  val 0.3404 (best 0.3404)  3s
+  [mlp_ppo s2] it   50  train cut 0.426 imb 0.091  val 0.3506 (best 0.3404)  6s
+  [mlp_ppo s2] it   75  train cut 0.164 imb 0.062  val 0.3499 (best 0.3404)  9s
+  [gnn_ppo s4] it  250  train cut 0.106 imb 0.053  val 0.2267 (best 0.2267)  193s
+  [mlp_ppo s2] it  100  train cut 0.308 imb 0.143  val 0.3411 (best 0.3404)  12s
+  [mlp_ppo s2] it  125  train cut 0.143 imb 0.057  val 0.3411 (best 0.3404)  14s
+  [mlp_ppo s2] it  150  train cut 0.177 imb 0.087  val 0.3409 (best 0.3404)  17s
+  [mlp_ppo s2] it  175  train cut 0.311 imb 0.067  val 0.3314 (best 0.3314)  20s
+  [mlp_ppo s2] it  200  train cut 0.130 imb 0.064  val 0.3171 (best 0.3171)  23s
+  [mlp_ppo s2] it  225  train cut 0.092 imb 0.041  val 0.3031 (best 0.3031)  26s
+  [mlp_ppo s2] it  250  train cut 0.165 imb 0.078  val 0.3133 (best 0.3031)  29s
+  [gnn_ppo s4] it  275  train cut 0.266 imb 0.091  val 0.2293 (best 0.2267)  212s
+  [mlp_ppo s2] it  275  train cut 0.282 imb 0.161  val 0.2927 (best 0.2927)  32s
+  [mlp_ppo s2] it  300  train cut 0.246 imb 0.136  val 0.2843 (best 0.2843)  35s
+  [mlp_ppo s2] it  325  train cut 0.362 imb 0.103  val 0.2745 (best 0.2745)  38s
+  [mlp_ppo s2] it  350  train cut 0.128 imb 0.073  val 0.2848 (best 0.2745)  40s
+  [mlp_ppo s2] it  375  train cut 0.085 imb 0.055  val 0.2648 (best 0.2648)  43s
+  [mlp_ppo s2] it  400  train cut 0.284 imb 0.128  val 0.2700 (best 0.2648)  46s
+  [mlp_ppo s2] it  425  train cut 0.106 imb 0.061  val 0.2696 (best 0.2648)  49s
+  [mlp_ppo s2] it  450  train cut 0.119 imb 0.069  val 0.2793 (best 0.2648)  52s
+  [mlp_ppo s2] it  475  train cut 0.260 imb 0.122  val 0.2667 (best 0.2648)  54s
+  [gnn_ppo s4] it  300  train cut 0.184 imb 0.057  val 0.2153 (best 0.2153)  240s
+  [mlp_ppo s2] it  500  train cut 0.131 imb 0.054  val 0.2740 (best 0.2648)  58s
+  [mlp_ppo s2] it  525  train cut 0.309 imb 0.059  val 0.2767 (best 0.2648)  60s
+  [mlp_ppo s2] it  550  train cut 0.271 imb 0.136  val 0.2622 (best 0.2622)  63s
+  [mlp_ppo s2] it  575  train cut 0.109 imb 0.042  val 0.2590 (best 0.2590)  66s
+  [mlp_ppo s2] it  600  train cut 0.128 imb 0.078  val 0.2714 (best 0.2590)  69s
+  [gnn_ppo s4] it  325  train cut 0.275 imb 0.091  val 0.2199 (best 0.2153)  259s
+  finished mlp_ppo seed 2 (train 69s, total elapsed 1228s)
+  [mlp_ppo s3] it   25  train cut 0.421 imb 0.055  val 0.3474 (best 0.3474)  3s
+  [mlp_ppo s3] it   50  train cut 0.194 imb 0.097  val 0.3508 (best 0.3474)  5s
+  [mlp_ppo s3] it   75  train cut 0.176 imb 0.059  val 0.3466 (best 0.3466)  8s
+  [mlp_ppo s3] it  100  train cut 0.175 imb 0.087  val 0.3403 (best 0.3403)  11s
+  [mlp_ppo s3] it  125  train cut 0.315 imb 0.071  val 0.3411 (best 0.3403)  13s
+  [mlp_ppo s3] it  150  train cut 0.119 imb 0.059  val 0.3375 (best 0.3375)  16s
+  [gnn_ppo s4] it  350  train cut 0.252 imb 0.067  val 0.2165 (best 0.2153)  281s
+  [mlp_ppo s3] it  175  train cut 0.158 imb 0.050  val 0.3190 (best 0.3190)  18s
+  [mlp_ppo s3] it  200  train cut 0.114 imb 0.075  val 0.3174 (best 0.3174)  21s
+  [mlp_ppo s3] it  225  train cut 0.241 imb 0.115  val 0.3023 (best 0.3023)  23s
+  [mlp_ppo s3] it  250  train cut 0.292 imb 0.085  val 0.3113 (best 0.3023)  26s
+  [mlp_ppo s3] it  275  train cut 0.297 imb 0.100  val 0.2780 (best 0.2780)  28s
+  [mlp_ppo s3] it  300  train cut 0.304 imb 0.059  val 0.2826 (best 0.2780)  31s
+  [mlp_ppo s3] it  325  train cut 0.120 imb 0.054  val 0.2852 (best 0.2780)  33s
+  [mlp_ppo s3] it  350  train cut 0.282 imb 0.057  val 0.2790 (best 0.2780)  36s
+  [gnn_ppo s4] it  375  train cut 0.072 imb 0.030  val 0.2183 (best 0.2153)  302s
+  [mlp_ppo s3] it  375  train cut 0.122 imb 0.061  val 0.2798 (best 0.2780)  39s
+  [mlp_ppo s3] it  400  train cut 0.264 imb 0.091  val 0.2825 (best 0.2780)  42s
+  [mlp_ppo s3] it  425  train cut 0.251 imb 0.100  val 0.2790 (best 0.2780)  45s
+  [mlp_ppo s3] it  450  train cut 0.170 imb 0.063  val 0.2831 (best 0.2780)  47s
+  [mlp_ppo s3] it  475  train cut 0.262 imb 0.111  val 0.2840 (best 0.2780)  50s
+  [mlp_ppo s3] it  500  train cut 0.285 imb 0.100  val 0.2799 (best 0.2780)  53s
+  [mlp_ppo s3] it  525  train cut 0.245 imb 0.077  val 0.2673 (best 0.2673)  55s
+  [mlp_ppo s3] it  550  train cut 0.138 imb 0.058  val 0.2788 (best 0.2673)  58s
+  [gnn_ppo s4] it  400  train cut 0.279 imb 0.081  val 0.2313 (best 0.2153)  325s
+  [mlp_ppo s3] it  575  train cut 0.303 imb 0.053  val 0.2763 (best 0.2673)  61s
+  [mlp_ppo s3] it  600  train cut 0.119 imb 0.044  val 0.2820 (best 0.2673)  63s
+  finished mlp_ppo seed 3 (train 63s, total elapsed 1305s)
+  [gnn_ppo s4] it  425  train cut 0.224 imb 0.120  val 0.2282 (best 0.2153)  345s
+  [mlp_ppo s4] it   25  train cut 0.699 imb 0.057  val 0.3845 (best 0.3845)  3s
+  [mlp_ppo s4] it   50  train cut 0.440 imb 0.125  val 0.3941 (best 0.3845)  6s
+  [mlp_ppo s4] it   75  train cut 0.360 imb 0.111  val 0.3558 (best 0.3558)  8s
+  [mlp_ppo s4] it  100  train cut 0.194 imb 0.057  val 0.3466 (best 0.3466)  10s
+  [mlp_ppo s4] it  125  train cut 0.137 imb 0.092  val 0.3466 (best 0.3466)  13s
+  [mlp_ppo s4] it  150  train cut 0.157 imb 0.071  val 0.3402 (best 0.3402)  15s
+  [mlp_ppo s4] it  175  train cut 0.176 imb 0.059  val 0.3402 (best 0.3402)  18s
+  [mlp_ppo s4] it  200  train cut 0.155 imb 0.071  val 0.3399 (best 0.3399)  21s
+  [gnn_ppo s4] it  450  train cut 0.244 imb 0.077  val 0.2239 (best 0.2153)  363s
+  [mlp_ppo s4] it  225  train cut 0.330 imb 0.116  val 0.3315 (best 0.3315)  24s
+  [mlp_ppo s4] it  250  train cut 0.140 imb 0.072  val 0.3190 (best 0.3190)  26s
+  [mlp_ppo s4] it  275  train cut 0.306 imb 0.091  val 0.2991 (best 0.2991)  29s
+  [mlp_ppo s4] it  300  train cut 0.229 imb 0.057  val 0.2978 (best 0.2978)  32s
+  [mlp_ppo s4] it  325  train cut 0.329 imb 0.091  val 0.2910 (best 0.2910)  35s
+  [mlp_ppo s4] it  350  train cut 0.347 imb 0.067  val 0.3033 (best 0.2910)  38s
+  [gnn_ppo s4] it  475  train cut 0.141 imb 0.058  val 0.2116 (best 0.2116)  382s
+  [mlp_ppo s4] it  375  train cut 0.100 imb 0.042  val 0.2982 (best 0.2910)  41s
+  [mlp_ppo s4] it  400  train cut 0.282 imb 0.081  val 0.2982 (best 0.2910)  44s
+  [mlp_ppo s4] it  425  train cut 0.281 imb 0.120  val 0.3014 (best 0.2910)  46s
+  [mlp_ppo s4] it  450  train cut 0.295 imb 0.077  val 0.2818 (best 0.2818)  49s
+  [mlp_ppo s4] it  475  train cut 0.103 imb 0.058  val 0.2839 (best 0.2818)  51s
+  [mlp_ppo s4] it  500  train cut 0.276 imb 0.067  val 0.2798 (best 0.2798)  54s
+  [mlp_ppo s4] it  525  train cut 0.277 imb 0.100  val 0.2798 (best 0.2798)  57s
+  [mlp_ppo s4] it  550  train cut 0.273 imb 0.071  val 0.2840 (best 0.2798)  60s
+  [mlp_ppo s4] it  575  train cut 0.114 imb 0.052  val 0.2833 (best 0.2798)  62s
+  [gnn_ppo s4] it  500  train cut 0.232 imb 0.063  val 0.2072 (best 0.2072)  405s
+  [mlp_ppo s4] it  600  train cut 0.139 imb 0.067  val 0.2772 (best 0.2772)  65s
+  finished mlp_ppo seed 4 (train 65s, total elapsed 1385s)
+  [gnn_ppo s4] it  525  train cut 0.239 imb 0.100  val 0.2206 (best 0.2072)  426s
+  [gnn_ppo_1layer s0] it   25  train cut 0.404 imb 0.120  val 0.3941 (best 0.3941)  10s
+  [gnn_ppo_1layer s0] it   50  train cut 0.408 imb 0.091  val 0.3930 (best 0.3930)  21s
+  [gnn_ppo s4] it  550  train cut 0.225 imb 0.071  val 0.2238 (best 0.2072)  449s
+  [gnn_ppo_1layer s0] it   75  train cut 0.188 imb 0.059  val 0.3779 (best 0.3779)  33s
+  [gnn_ppo_1layer s0] it  100  train cut 0.297 imb 0.117  val 0.2956 (best 0.2956)  42s
+  [gnn_ppo s4] it  575  train cut 0.137 imb 0.028  val 0.2159 (best 0.2072)  470s
+  [gnn_ppo_1layer s0] it  125  train cut 0.134 imb 0.055  val 0.2724 (best 0.2724)  52s
+  [gnn_ppo_1layer s0] it  150  train cut 0.120 imb 0.050  val 0.2748 (best 0.2724)  62s
+  [gnn_ppo s4] it  600  train cut 0.131 imb 0.026  val 0.2224 (best 0.2072)  486s
+  [gnn_ppo_1layer s0] it  175  train cut 0.140 imb 0.067  val 0.2600 (best 0.2600)  72s
+  [gnn_ppo_1layer s0] it  200  train cut 0.238 imb 0.106  val 0.2556 (best 0.2556)  81s
+  [gnn_ppo_1layer s0] it  225  train cut 0.112 imb 0.049  val 0.2481 (best 0.2481)  92s
+  [gnn_ppo_1layer s0] it  250  train cut 0.255 imb 0.125  val 0.2479 (best 0.2479)  101s
+  finished gnn_ppo seed 4 (train 486s, total elapsed 1488s)
+  [gnn_ppo_1layer s0] it  275  train cut 0.264 imb 0.071  val 0.2519 (best 0.2479)  112s
+  [gnn_ppo_1layer s1] it   25  train cut 0.237 imb 0.067  val 0.3941 (best 0.3941)  9s
+  [gnn_ppo_1layer s1] it   50  train cut 0.446 imb 0.059  val 0.3941 (best 0.3941)  19s
+  [gnn_ppo_1layer s0] it  300  train cut 0.089 imb 0.045  val 0.2402 (best 0.2402)  123s
+  [gnn_ppo_1layer s1] it   75  train cut 0.347 imb 0.091  val 0.3594 (best 0.3594)  29s
+  [gnn_ppo_1layer s0] it  325  train cut 0.251 imb 0.071  val 0.2308 (best 0.2308)  135s
+  [gnn_ppo_1layer s1] it  100  train cut 0.291 imb 0.100  val 0.2926 (best 0.2926)  40s
+  [gnn_ppo_1layer s0] it  350  train cut 0.114 imb 0.048  val 0.2272 (best 0.2272)  146s
+  [gnn_ppo_1layer s1] it  125  train cut 0.169 imb 0.077  val 0.2698 (best 0.2698)  51s
+  [gnn_ppo_1layer s0] it  375  train cut 0.279 imb 0.071  val 0.2268 (best 0.2268)  155s
+  [gnn_ppo_1layer s0] it  400  train cut 0.297 imb 0.059  val 0.2381 (best 0.2268)  163s
+  [gnn_ppo_1layer s1] it  150  train cut 0.303 imb 0.077  val 0.2751 (best 0.2698)  62s
+  [gnn_ppo_1layer s0] it  425  train cut 0.217 imb 0.101  val 0.2265 (best 0.2265)  173s
+  [gnn_ppo_1layer s1] it  175  train cut 0.327 imb 0.053  val 0.2619 (best 0.2619)  71s
+  [gnn_ppo_1layer s1] it  200  train cut 0.132 imb 0.080  val 0.2437 (best 0.2437)  81s
+  [gnn_ppo_1layer s0] it  450  train cut 0.278 imb 0.091  val 0.2316 (best 0.2265)  185s
+  [gnn_ppo_1layer s1] it  225  train cut 0.286 imb 0.128  val 0.2524 (best 0.2437)  90s
+  [gnn_ppo_1layer s0] it  475  train cut 0.254 imb 0.085  val 0.2241 (best 0.2241)  195s
+  [gnn_ppo_1layer s1] it  250  train cut 0.106 imb 0.063  val 0.2697 (best 0.2437)  101s
+  [gnn_ppo_1layer s0] it  500  train cut 0.254 imb 0.073  val 0.2232 (best 0.2232)  205s
+  [gnn_ppo_1layer s0] it  525  train cut 0.117 imb 0.039  val 0.2178 (best 0.2178)  213s
+  [gnn_ppo_1layer s1] it  275  train cut 0.260 imb 0.073  val 0.2570 (best 0.2437)  111s
+  [gnn_ppo_1layer s0] it  550  train cut 0.244 imb 0.067  val 0.2197 (best 0.2178)  223s
+  [gnn_ppo_1layer s1] it  300  train cut 0.294 imb 0.061  val 0.2554 (best 0.2437)  122s
+  [gnn_ppo_1layer s0] it  575  train cut 0.236 imb 0.125  val 0.2320 (best 0.2178)  233s
+  [gnn_ppo_1layer s1] it  325  train cut 0.270 imb 0.111  val 0.2640 (best 0.2437)  131s
+  [gnn_ppo_1layer s0] it  600  train cut 0.139 imb 0.036  val 0.2245 (best 0.2178)  242s
+  [gnn_ppo_1layer s1] it  350  train cut 0.255 imb 0.111  val 0.2537 (best 0.2437)  142s
+  [gnn_ppo_1layer s1] it  375  train cut 0.268 imb 0.125  val 0.2491 (best 0.2437)  152s
+  [gnn_ppo_1layer s1] it  400  train cut 0.141 imb 0.051  val 0.2437 (best 0.2437)  163s
+  finished gnn_ppo_1layer seed 0 (train 242s, total elapsed 1655s)
+  [gnn_ppo_1layer s1] it  425  train cut 0.136 imb 0.051  val 0.2328 (best 0.2328)  171s
+  [gnn_ppo_1layer s2] it   25  train cut 0.502 imb 0.067  val 0.3941 (best 0.3941)  9s
+  [gnn_ppo_1layer s1] it  450  train cut 0.288 imb 0.067  val 0.2400 (best 0.2328)  182s
+  [gnn_ppo_1layer s2] it   50  train cut 0.441 imb 0.091  val 0.3941 (best 0.3941)  21s
+  [gnn_ppo_1layer s1] it  475  train cut 0.263 imb 0.073  val 0.2376 (best 0.2328)  193s
+  [gnn_ppo_1layer s2] it   75  train cut 0.157 imb 0.059  val 0.3481 (best 0.3481)  32s
+  [gnn_ppo_1layer s1] it  500  train cut 0.128 imb 0.056  val 0.2366 (best 0.2328)  203s
+  [gnn_ppo_1layer s2] it  100  train cut 0.268 imb 0.143  val 0.2899 (best 0.2899)  43s
+  [gnn_ppo_1layer s1] it  525  train cut 0.257 imb 0.106  val 0.2453 (best 0.2328)  213s
+  [gnn_ppo_1layer s2] it  125  train cut 0.118 imb 0.054  val 0.2871 (best 0.2871)  56s
+  [gnn_ppo_1layer s1] it  550  train cut 0.123 imb 0.077  val 0.2414 (best 0.2328)  224s
+  [gnn_ppo_1layer s2] it  150  train cut 0.125 imb 0.082  val 0.2820 (best 0.2820)  67s
+  [gnn_ppo_1layer s1] it  575  train cut 0.264 imb 0.061  val 0.2461 (best 0.2328)  235s
+  [gnn_ppo_1layer s2] it  175  train cut 0.278 imb 0.067  val 0.2709 (best 0.2709)  77s
+  [gnn_ppo_1layer s1] it  600  train cut 0.220 imb 0.161  val 0.2428 (best 0.2328)  245s
+  [gnn_ppo_1layer s2] it  200  train cut 0.108 imb 0.067  val 0.2652 (best 0.2652)  86s
+  [gnn_ppo_1layer s2] it  225  train cut 0.108 imb 0.044  val 0.2505 (best 0.2505)  98s
+  finished gnn_ppo_1layer seed 1 (train 245s, total elapsed 1759s)
+  [gnn_ppo_1layer s2] it  250  train cut 0.165 imb 0.057  val 0.2532 (best 0.2505)  109s
+  [gnn_ppo_1layer s3] it   25  train cut 0.228 imb 0.059  val 0.3941 (best 0.3941)  10s
+  [gnn_ppo_1layer s2] it  275  train cut 0.254 imb 0.161  val 0.2573 (best 0.2505)  119s
+  [gnn_ppo_1layer s3] it   50  train cut 0.179 imb 0.097  val 0.3883 (best 0.3883)  21s
+  [gnn_ppo_1layer s2] it  300  train cut 0.253 imb 0.143  val 0.2507 (best 0.2505)  131s
+  [gnn_ppo_1layer s3] it   75  train cut 0.146 imb 0.059  val 0.3570 (best 0.3570)  31s
+  [gnn_ppo_1layer s2] it  325  train cut 0.334 imb 0.103  val 0.2586 (best 0.2505)  140s
+  [gnn_ppo_1layer s3] it  100  train cut 0.134 imb 0.052  val 0.2871 (best 0.2871)  42s
+  [gnn_ppo_1layer s2] it  350  train cut 0.123 imb 0.070  val 0.2457 (best 0.2457)  150s
+  [gnn_ppo_1layer s3] it  125  train cut 0.269 imb 0.071  val 0.2760 (best 0.2760)  52s
+  [gnn_ppo_1layer s2] it  375  train cut 0.086 imb 0.055  val 0.2514 (best 0.2457)  161s
+  [gnn_ppo_1layer s3] it  150  train cut 0.124 imb 0.055  val 0.2747 (best 0.2747)  62s
+  [gnn_ppo_1layer s2] it  400  train cut 0.231 imb 0.128  val 0.2347 (best 0.2347)  173s
+  [gnn_ppo_1layer s3] it  175  train cut 0.160 imb 0.048  val 0.2679 (best 0.2679)  72s
+  [gnn_ppo_1layer s2] it  425  train cut 0.101 imb 0.053  val 0.2444 (best 0.2347)  183s
+  [gnn_ppo_1layer s3] it  200  train cut 0.099 imb 0.070  val 0.2742 (best 0.2679)  82s
+  [gnn_ppo_1layer s2] it  450  train cut 0.106 imb 0.065  val 0.2366 (best 0.2347)  193s
+  [gnn_ppo_1layer s3] it  225  train cut 0.198 imb 0.120  val 0.2541 (best 0.2541)  94s
+  [gnn_ppo_1layer s2] it  475  train cut 0.228 imb 0.128  val 0.2297 (best 0.2297)  204s
+  [gnn_ppo_1layer s3] it  250  train cut 0.266 imb 0.085  val 0.2536 (best 0.2536)  103s
+  [gnn_ppo_1layer s2] it  500  train cut 0.113 imb 0.048  val 0.2238 (best 0.2238)  215s
+  [gnn_ppo_1layer s3] it  275  train cut 0.237 imb 0.100  val 0.2589 (best 0.2536)  114s
+  [gnn_ppo_1layer s2] it  525  train cut 0.255 imb 0.059  val 0.2242 (best 0.2238)  224s
+  [gnn_ppo_1layer s3] it  300  train cut 0.277 imb 0.059  val 0.2557 (best 0.2536)  126s
+  [gnn_ppo_1layer s2] it  550  train cut 0.257 imb 0.143  val 0.2345 (best 0.2238)  232s
+  [gnn_ppo_1layer s3] it  325  train cut 0.132 imb 0.052  val 0.2514 (best 0.2514)  134s
+  [gnn_ppo_1layer s2] it  575  train cut 0.117 imb 0.030  val 0.2244 (best 0.2238)  241s
+  [gnn_ppo_1layer s3] it  350  train cut 0.272 imb 0.057  val 0.2370 (best 0.2370)  144s
+  [gnn_ppo_1layer s2] it  600  train cut 0.132 imb 0.031  val 0.2310 (best 0.2238)  251s
+  [gnn_ppo_1layer s3] it  375  train cut 0.110 imb 0.051  val 0.2410 (best 0.2370)  153s
+  [gnn_ppo_1layer s3] it  400  train cut 0.245 imb 0.091  val 0.2395 (best 0.2370)  165s
+  finished gnn_ppo_1layer seed 2 (train 251s, total elapsed 1932s)
+  [gnn_ppo_1layer s3] it  425  train cut 0.247 imb 0.100  val 0.2467 (best 0.2370)  175s
+  [gnn_ppo_1layer s4] it   25  train cut 0.420 imb 0.057  val 0.3941 (best 0.3941)  10s
+  [gnn_ppo_1layer s3] it  450  train cut 0.152 imb 0.056  val 0.2346 (best 0.2346)  185s
+  [gnn_ppo_1layer s3] it  475  train cut 0.245 imb 0.111  val 0.2307 (best 0.2307)  195s
+  [gnn_ppo_1layer s4] it   50  train cut 0.412 imb 0.125  val 0.3941 (best 0.3941)  21s
+  [gnn_ppo_1layer s4] it   75  train cut 0.372 imb 0.111  val 0.3695 (best 0.3695)  31s
+  [gnn_ppo_1layer s3] it  500  train cut 0.257 imb 0.100  val 0.2320 (best 0.2307)  207s
+  [gnn_ppo_1layer s4] it  100  train cut 0.137 imb 0.050  val 0.3206 (best 0.3206)  41s
+  [gnn_ppo_1layer s3] it  525  train cut 0.251 imb 0.077  val 0.2297 (best 0.2297)  217s
+  [gnn_ppo_1layer s4] it  125  train cut 0.110 imb 0.086  val 0.3117 (best 0.3117)  50s
+  [gnn_ppo_1layer s3] it  550  train cut 0.144 imb 0.050  val 0.2285 (best 0.2285)  226s
+  [gnn_ppo_1layer s4] it  150  train cut 0.119 imb 0.065  val 0.2926 (best 0.2926)  60s
+  [gnn_ppo_1layer s3] it  575  train cut 0.273 imb 0.053  val 0.2280 (best 0.2280)  235s
+  [gnn_ppo_1layer s4] it  175  train cut 0.119 imb 0.059  val 0.2754 (best 0.2754)  70s
+  [gnn_ppo_1layer s3] it  600  train cut 0.121 imb 0.044  val 0.2260 (best 0.2260)  246s
+  [gnn_ppo_1layer s4] it  200  train cut 0.120 imb 0.051  val 0.2651 (best 0.2651)  79s
+  [gnn_ppo_1layer s4] it  225  train cut 0.298 imb 0.116  val 0.2625 (best 0.2625)  88s
+  finished gnn_ppo_1layer seed 3 (train 246s, total elapsed 2028s)
+  [gap s0] graphs    400 loss 1.263 val 0.2403
+  [gnn_ppo_1layer s4] it  250  train cut 0.105 imb 0.053  val 0.2674 (best 0.2625)  98s
+  [gap s0] graphs    800 loss 0.310 val 0.2241
+  [gap s0] graphs   1200 loss 1.614 val 0.2381
+  [gap s0] graphs   1600 loss 1.154 val 0.2328
+  [gap s0] graphs   2000 loss 0.133 val 0.2332
+  [gap s0] graphs   2400 loss 0.043 val 0.2261
+  [gap s0] graphs   2800 loss 0.160 val 0.2350
+  [gap s0] graphs   3200 loss 0.967 val 0.2276
+  [gnn_ppo_1layer s4] it  275  train cut 0.319 imb 0.091  val 0.2597 (best 0.2597)  108s
+  [gap s0] graphs   3600 loss 0.189 val 0.2389
+  [gap s0] graphs   4000 loss 1.182 val 0.2359
+  [gap s0] graphs   4400 loss 0.229 val 0.2332
+  [gap s0] graphs   4800 loss 0.391 val 0.2293
+  [gap s0] graphs   5200 loss 0.254 val 0.2343
+  [gap s0] graphs   5600 loss 0.220 val 0.2334
+  [gap s0] graphs   6000 loss 0.312 val 0.2343
+  [gap s0] graphs   6400 loss 1.073 val 0.2329
+  [gap s0] graphs   6800 loss 0.866 val 0.2342
+  [gap s0] graphs   7200 loss 0.116 val 0.2289
+  [gnn_ppo_1layer s4] it  300  train cut 0.230 imb 0.057  val 0.2475 (best 0.2475)  120s
+  [gap s0] graphs   7600 loss 0.786 val 0.2208
+  [gap s0] graphs   8000 loss 1.363 val 0.2178
+  [gap s0] graphs   8400 loss 0.614 val 0.2346
+  [gap s0] graphs   8800 loss 0.318 val 0.2239
+  [gap s0] graphs   9200 loss 0.042 val 0.2348
+  [gap s0] graphs   9600 loss 0.652 val 0.2422
+  finished gnn_gap seed 0 (train 32s, total elapsed 2061s)
+  [gnn_ppo_1layer s4] it  325  train cut 0.296 imb 0.091  val 0.2416 (best 0.2416)  129s
+  [gap s1] graphs    400 loss 0.202 val 0.2371
+  [gap s1] graphs    800 loss 0.338 val 0.2338
+  [gap s1] graphs   1200 loss 0.716 val 0.2351
+  [gap s1] graphs   1600 loss 0.210 val 0.2296
+  [gap s1] graphs   2000 loss 0.193 val 0.2260
+  [gap s1] graphs   2400 loss 1.514 val 0.2142
+  [gap s1] graphs   2800 loss 1.056 val 0.2311
+  [gap s1] graphs   3200 loss 0.640 val 0.2290
+  [gap s1] graphs   3600 loss 0.089 val 0.2291
+  [gnn_ppo_1layer s4] it  350  train cut 0.291 imb 0.067  val 0.2530 (best 0.2416)  140s
+  [gap s1] graphs   4000 loss 0.928 val 0.2363
+  [gap s1] graphs   4400 loss 0.022 val 0.2209
+  [gap s1] graphs   4800 loss 1.723 val 0.2237
+  [gap s1] graphs   5200 loss 0.094 val 0.2219
+  [gap s1] graphs   5600 loss 0.152 val 0.2262
+  [gap s1] graphs   6000 loss 0.174 val 0.2310
+  [gap s1] graphs   6400 loss 0.049 val 0.2379
+  [gap s1] graphs   6800 loss 1.007 val 0.2249
+  [gnn_ppo_1layer s4] it  375  train cut 0.095 imb 0.038  val 0.2301 (best 0.2301)  150s
+  [gap s1] graphs   7200 loss 0.122 val 0.2216
+  [gap s1] graphs   7600 loss 0.923 val 0.2118
+  [gap s1] graphs   8000 loss 0.027 val 0.2210
+  [gap s1] graphs   8400 loss 0.157 val 0.2143
+  [gap s1] graphs   8800 loss 0.163 val 0.2118
+  [gap s1] graphs   9200 loss 0.443 val 0.2165
+  [gap s1] graphs   9600 loss 1.094 val 0.2182
+  finished gnn_gap seed 1 (train 30s, total elapsed 2092s)
+  [gap s2] graphs    400 loss 0.215 val 0.2323
+  [gnn_ppo_1layer s4] it  400  train cut 0.282 imb 0.081  val 0.2353 (best 0.2301)  161s
+  [gap s2] graphs    800 loss 0.226 val 0.2344
+  [gap s2] graphs   1200 loss 0.890 val 0.2310
+  [gap s2] graphs   1600 loss 0.095 val 0.2447
+  [gap s2] graphs   2000 loss 0.041 val 0.2438
+  [gap s2] graphs   2400 loss 0.270 val 0.2417
+  [gap s2] graphs   2800 loss 0.107 val 0.2239
+  [gap s2] graphs   3200 loss 0.691 val 0.2381
+  [gap s2] graphs   3600 loss 0.159 val 0.2362
+  [gnn_ppo_1layer s4] it  425  train cut 0.245 imb 0.120  val 0.2334 (best 0.2301)  171s
+  [gap s2] graphs   4000 loss 0.144 val 0.2423
+  [gap s2] graphs   4400 loss 0.243 val 0.2271
+  [gap s2] graphs   4800 loss 0.114 val 0.2347
+  [gap s2] graphs   5200 loss 0.479 val 0.2441
+  [gap s2] graphs   5600 loss 0.375 val 0.2290
+  [gap s2] graphs   6000 loss 0.834 val 0.2291
+  [gap s2] graphs   6400 loss 0.055 val 0.2321
+  [gnn_ppo_1layer s4] it  450  train cut 0.245 imb 0.077  val 0.2411 (best 0.2301)  180s
+  [gap s2] graphs   6800 loss 0.772 val 0.2205
+  [gap s2] graphs   7200 loss 1.353 val 0.2312
+  [gap s2] graphs   7600 loss 0.577 val 0.2212
+  [gap s2] graphs   8000 loss 1.170 val 0.2285
+  [gap s2] graphs   8400 loss 0.275 val 0.2352
+  [gap s2] graphs   8800 loss 0.196 val 0.2403
+  [gap s2] graphs   9200 loss 0.343 val 0.2550
+  [gap s2] graphs   9600 loss 1.296 val 0.2259
+  [gnn_ppo_1layer s4] it  475  train cut 0.116 imb 0.021  val 0.2370 (best 0.2301)  189s
+  finished gnn_gap seed 2 (train 30s, total elapsed 2122s)
+  [gap s3] graphs    400 loss 0.250 val 0.2637
+  [gap s3] graphs    800 loss 0.154 val 0.2615
+  [gap s3] graphs   1200 loss 0.591 val 0.2489
+  [gap s3] graphs   1600 loss 1.327 val 0.2556
+  [gap s3] graphs   2000 loss 0.491 val 0.2561
+  [gap s3] graphs   2400 loss 0.337 val 0.2514
+  [gap s3] graphs   2800 loss 1.703 val 0.2497
+  [gnn_ppo_1layer s4] it  500  train cut 0.265 imb 0.067  val 0.2292 (best 0.2292)  200s
+  [gap s3] graphs   3200 loss 1.903 val 0.2543
+  [gap s3] graphs   3600 loss 0.460 val 0.2564
+  [gap s3] graphs   4000 loss 0.238 val 0.2458
+  [gap s3] graphs   4400 loss 0.625 val 0.2536
+  [gap s3] graphs   4800 loss 0.135 val 0.2533
+  [gap s3] graphs   5200 loss 0.417 val 0.2575
+  [gap s3] graphs   5600 loss 1.675 val 0.2544
+  [gap s3] graphs   6000 loss 1.616 val 0.2502
+  [gap s3] graphs   6400 loss 1.782 val 0.2433
+  [gnn_ppo_1layer s4] it  525  train cut 0.255 imb 0.100  val 0.2392 (best 0.2292)  210s
+  [gap s3] graphs   6800 loss 0.263 val 0.2469
+  [gap s3] graphs   7200 loss 0.120 val 0.2309
+  [gap s3] graphs   7600 loss 0.269 val 0.2370
+  [gap s3] graphs   8000 loss 1.575 val 0.2376
+  [gap s3] graphs   8400 loss 1.416 val 0.2297
+  [gap s3] graphs   8800 loss 1.049 val 0.2331
+  [gap s3] graphs   9200 loss 0.209 val 0.2289
+  [gap s3] graphs   9600 loss 0.164 val 0.2273
+  finished gnn_gap seed 3 (train 29s, total elapsed 2152s)
+  [gnn_ppo_1layer s4] it  550  train cut 0.236 imb 0.071  val 0.2318 (best 0.2292)  220s
+  [gap s4] graphs    400 loss 0.155 val 0.2347
+  [gap s4] graphs    800 loss 0.888 val 0.2325
+  [gap s4] graphs   1200 loss 1.178 val 0.2292
+  [gap s4] graphs   1600 loss 0.313 val 0.2168
+  [gap s4] graphs   2000 loss 0.245 val 0.2195
+  [gap s4] graphs   2400 loss 1.021 val 0.2274
+  [gap s4] graphs   2800 loss 0.251 val 0.2294
+  [gnn_ppo_1layer s4] it  575  train cut 0.135 imb 0.021  val 0.2197 (best 0.2197)  230s
+  [gap s4] graphs   3200 loss 0.193 val 0.2256
+  [gap s4] graphs   3600 loss 1.214 val 0.2323
+  [gap s4] graphs   4000 loss 0.569 val 0.2184
+  [gap s4] graphs   4400 loss 1.645 val 0.2178
+  [gap s4] graphs   4800 loss 1.463 val 0.2186
+  [gap s4] graphs   5200 loss 0.792 val 0.2334
+  [gap s4] graphs   5600 loss 0.065 val 0.2337
+  [gnn_ppo_1layer s4] it  600  train cut 0.119 imb 0.038  val 0.2470 (best 0.2197)  238s
+  [gap s4] graphs   6000 loss 0.048 val 0.2136
+  [gap s4] graphs   6400 loss 1.273 val 0.2198
+  [gap s4] graphs   6800 loss 0.159 val 0.2197
+  [gap s4] graphs   7200 loss 0.816 val 0.2269
+  [gap s4] graphs   7600 loss 0.254 val 0.2433
+  [gap s4] graphs   8000 loss 0.177 val 0.2271
+  [gap s4] graphs   8400 loss 0.146 val 0.2128
+  [gap s4] graphs   8800 loss 0.354 val 0.2250
+  [gap s4] graphs   9200 loss 0.083 val 0.2134
+  [gap s4] graphs   9600 loss 0.067 val 0.2350
+  finished gnn_gap seed 4 (train 29s, total elapsed 2183s)
+  finished gnn_ppo_1layer seed 4 (train 238s, total elapsed 2195s)
+  [sweep_lam0.0 s0] it   25  train cut 0.199 imb 0.320  val 0.1848 (best 0.1848)  14s
+  [sweep_lam0.0 s1] it   25  train cut 0.150 imb 0.333  val 0.1848 (best 0.1848)  15s
+  [sweep_lam0.0 s0] it   50  train cut 0.104 imb 0.210  val 0.1069 (best 0.1069)  28s
+  [sweep_lam0.0 s1] it   50  train cut 0.177 imb 0.310  val 0.1848 (best 0.1848)  28s
+  [sweep_lam0.0 s0] it   75  train cut 0.100 imb 0.231  val 0.1020 (best 0.1020)  41s
+  [sweep_lam0.0 s1] it   75  train cut 0.159 imb 0.318  val 0.1848 (best 0.1848)  43s
+  [sweep_lam0.0 s0] it  100  train cut 0.122 imb 0.262  val 0.1077 (best 0.1020)  55s
+  [sweep_lam0.0 s0] it  125  train cut 0.082 imb 0.221  val 0.0800 (best 0.0800)  68s
+  [sweep_lam0.0 s1] it  100  train cut 0.134 imb 0.254  val 0.1095 (best 0.1095)  57s
+  [sweep_lam0.0 s0] it  150  train cut 0.065 imb 0.195  val 0.0753 (best 0.0753)  80s
+  [sweep_lam0.0 s1] it  125  train cut 0.097 imb 0.208  val 0.0839 (best 0.0839)  70s
+  [sweep_lam0.0 s0] it  175  train cut 0.058 imb 0.188  val 0.0725 (best 0.0725)  93s
+  [sweep_lam0.0 s1] it  150  train cut 0.078 imb 0.179  val 0.0740 (best 0.0740)  83s
+  [sweep_lam0.0 s0] it  200  train cut 0.116 imb 0.238  val 0.0737 (best 0.0725)  107s
+  [sweep_lam0.0 s1] it  175  train cut 0.059 imb 0.128  val 0.0770 (best 0.0740)  96s
+  [sweep_lam0.0 s0] it  225  train cut 0.091 imb 0.227  val 0.0646 (best 0.0646)  119s
+  [sweep_lam0.0 s1] it  200  train cut 0.076 imb 0.139  val 0.0676 (best 0.0676)  108s
+  [sweep_lam0.0 s0] it  250  train cut 0.072 imb 0.151  val 0.0650 (best 0.0646)  132s
+  [sweep_lam0.0 s1] it  225  train cut 0.056 imb 0.205  val 0.0718 (best 0.0676)  122s
+  [sweep_lam0.0 s1] it  250  train cut 0.077 imb 0.136  val 0.0808 (best 0.0676)  134s
+  [sweep_lam0.0 s0] it  275  train cut 0.070 imb 0.196  val 0.0632 (best 0.0632)  147s
+  [sweep_lam0.0 s1] it  275  train cut 0.062 imb 0.207  val 0.0637 (best 0.0637)  147s
+  [sweep_lam0.0 s0] it  300  train cut 0.063 imb 0.214  val 0.0763 (best 0.0632)  162s
+  [sweep_lam0.0 s1] it  300  train cut 0.074 imb 0.171  val 0.0673 (best 0.0637)  161s
+  [sweep_lam0.0 s0] it  325  train cut 0.073 imb 0.241  val 0.0608 (best 0.0608)  175s
+  [sweep_lam0.0 s1] it  325  train cut 0.071 imb 0.175  val 0.0661 (best 0.0637)  174s
+  [sweep_lam0.0 s0] it  350  train cut 0.064 imb 0.225  val 0.0679 (best 0.0608)  187s
+  [sweep_lam0.0 s1] it  350  train cut 0.089 imb 0.214  val 0.0674 (best 0.0637)  186s
+  [sweep_lam0.0 s0] it  375  train cut 0.070 imb 0.173  val 0.0632 (best 0.0608)  199s
+  [sweep_lam0.0 s1] it  375  train cut 0.105 imb 0.122  val 0.0611 (best 0.0611)  201s
+  [sweep_lam0.0 s0] it  400  train cut 0.061 imb 0.180  val 0.0634 (best 0.0608)  214s
+  [sweep_lam0.0 s1] it  400  train cut 0.063 imb 0.175  val 0.0626 (best 0.0611)  214s
+  [sweep_lam0.0 s0] it  425  train cut 0.048 imb 0.162  val 0.0624 (best 0.0608)  228s
+  [sweep_lam0.0 s1] it  425  train cut 0.059 imb 0.152  val 0.0662 (best 0.0611)  226s
+  [sweep_lam0.0 s0] it  450  train cut 0.076 imb 0.171  val 0.0637 (best 0.0608)  241s
+  [sweep_lam0.0 s1] it  450  train cut 0.045 imb 0.162  val 0.0668 (best 0.0611)  240s
+  [sweep_lam0.0 s0] it  475  train cut 0.053 imb 0.159  val 0.0598 (best 0.0598)  253s
+  [sweep_lam0.0 s1] it  475  train cut 0.064 imb 0.175  val 0.0671 (best 0.0611)  254s
+  [sweep_lam0.0 s0] it  500  train cut 0.041 imb 0.215  val 0.0686 (best 0.0598)  267s
+  [sweep_lam0.0 s1] it  500  train cut 0.058 imb 0.198  val 0.0658 (best 0.0611)  268s
+  [sweep_lam0.0 s0] it  525  train cut 0.067 imb 0.269  val 0.0663 (best 0.0598)  281s
+  [sweep_lam0.0 s1] it  525  train cut 0.078 imb 0.120  val 0.0667 (best 0.0611)  282s
+  [sweep_lam0.0 s0] it  550  train cut 0.082 imb 0.232  val 0.0602 (best 0.0598)  294s
+  [sweep_lam0.0 s0] it  575  train cut 0.056 imb 0.155  val 0.0612 (best 0.0598)  306s
+  [sweep_lam0.0 s1] it  550  train cut 0.068 imb 0.155  val 0.0624 (best 0.0611)  296s
+  [sweep_lam0.0 s0] it  600  train cut 0.067 imb 0.105  val 0.0643 (best 0.0598)  321s
+  [sweep_lam0.0 s1] it  575  train cut 0.077 imb 0.246  val 0.0596 (best 0.0596)  310s
+  finished sweep_lam0.0 seed 0 (train 321s, total elapsed 2506s)
+  [sweep_lam0.0 s1] it  600  train cut 0.088 imb 0.262  val 0.0643 (best 0.0596)  323s
+  [sweep_lam0.0 s2] it   25  train cut 0.171 imb 0.319  val 0.1848 (best 0.1848)  13s
+  finished sweep_lam0.0 seed 1 (train 323s, total elapsed 2520s)
+  [sweep_lam0.0 s2] it   50  train cut 0.201 imb 0.300  val 0.1661 (best 0.1661)  26s
+  [sweep_lam0.5 s0] it   25  train cut 0.197 imb 0.313  val 0.3383 (best 0.3383)  13s
+  [sweep_lam0.0 s2] it   75  train cut 0.106 imb 0.198  val 0.1101 (best 0.1101)  40s
+  [sweep_lam0.5 s0] it   50  train cut 0.094 imb 0.212  val 0.2561 (best 0.2561)  26s
+  [sweep_lam0.0 s2] it  100  train cut 0.050 imb 0.189  val 0.0892 (best 0.0892)  54s
+  [sweep_lam0.5 s0] it   75  train cut 0.085 imb 0.178  val 0.1934 (best 0.1934)  40s
+  [sweep_lam0.0 s2] it  125  train cut 0.095 imb 0.189  val 0.0691 (best 0.0691)  66s
+  [sweep_lam0.5 s0] it  100  train cut 0.103 imb 0.212  val 0.1713 (best 0.1713)  53s
+  [sweep_lam0.0 s2] it  150  train cut 0.068 imb 0.214  val 0.0662 (best 0.0662)  78s
+  [sweep_lam0.5 s0] it  125  train cut 0.072 imb 0.184  val 0.1489 (best 0.1489)  66s
+  [sweep_lam0.0 s2] it  175  train cut 0.084 imb 0.223  val 0.0774 (best 0.0662)  90s
+  [sweep_lam0.5 s0] it  150  train cut 0.067 imb 0.107  val 0.1449 (best 0.1449)  79s
+  [sweep_lam0.0 s2] it  200  train cut 0.094 imb 0.184  val 0.0698 (best 0.0662)  104s
+  [sweep_lam0.5 s0] it  175  train cut 0.072 imb 0.057  val 0.1282 (best 0.1282)  92s
+  [sweep_lam0.0 s2] it  225  train cut 0.074 imb 0.174  val 0.0779 (best 0.0662)  120s
+  [sweep_lam0.5 s0] it  200  train cut 0.097 imb 0.063  val 0.1240 (best 0.1240)  106s
+  [sweep_lam0.5 s0] it  225  train cut 0.130 imb 0.047  val 0.1171 (best 0.1171)  120s
+  [sweep_lam0.0 s2] it  250  train cut 0.070 imb 0.137  val 0.0783 (best 0.0662)  134s
+  [sweep_lam0.0 s2] it  275  train cut 0.080 imb 0.237  val 0.0645 (best 0.0645)  146s
+  [sweep_lam0.5 s0] it  250  train cut 0.083 imb 0.066  val 0.1182 (best 0.1171)  133s
+  [sweep_lam0.0 s2] it  300  train cut 0.060 imb 0.217  val 0.0656 (best 0.0645)  157s
+  [sweep_lam0.5 s0] it  275  train cut 0.080 imb 0.092  val 0.1197 (best 0.1171)  149s
+  [sweep_lam0.0 s2] it  325  train cut 0.078 imb 0.198  val 0.0640 (best 0.0640)  169s
+  [sweep_lam0.5 s0] it  300  train cut 0.085 imb 0.114  val 0.1132 (best 0.1132)  163s
+  [sweep_lam0.0 s2] it  350  train cut 0.090 imb 0.164  val 0.0719 (best 0.0640)  182s
+  [sweep_lam0.5 s0] it  325  train cut 0.068 imb 0.065  val 0.1078 (best 0.1078)  177s
+  [sweep_lam0.0 s2] it  375  train cut 0.062 imb 0.146  val 0.0616 (best 0.0616)  194s
+  [sweep_lam0.5 s0] it  350  train cut 0.099 imb 0.071  val 0.1157 (best 0.1078)  189s
+  [sweep_lam0.0 s2] it  400  train cut 0.051 imb 0.201  val 0.0618 (best 0.0616)  207s
+  [sweep_lam0.5 s0] it  375  train cut 0.083 imb 0.059  val 0.1113 (best 0.1078)  201s
+  [sweep_lam0.0 s2] it  425  train cut 0.069 imb 0.165  val 0.0632 (best 0.0616)  221s
+  [sweep_lam0.5 s0] it  400  train cut 0.067 imb 0.085  val 0.1169 (best 0.1078)  216s
+  [sweep_lam0.0 s2] it  450  train cut 0.065 imb 0.150  val 0.0601 (best 0.0601)  234s
+  [sweep_lam0.5 s0] it  425  train cut 0.056 imb 0.099  val 0.1149 (best 0.1078)  229s
+  [sweep_lam0.0 s2] it  475  train cut 0.065 imb 0.196  val 0.0642 (best 0.0601)  249s
+  [sweep_lam0.5 s0] it  450  train cut 0.088 imb 0.064  val 0.1066 (best 0.1066)  243s
+  [sweep_lam0.0 s2] it  500  train cut 0.065 imb 0.107  val 0.0598 (best 0.0598)  263s
+  [sweep_lam0.5 s0] it  475  train cut 0.056 imb 0.044  val 0.1106 (best 0.1066)  255s
+  [sweep_lam0.0 s2] it  525  train cut 0.064 imb 0.217  val 0.0645 (best 0.0598)  276s
+  [sweep_lam0.5 s0] it  500  train cut 0.045 imb 0.106  val 0.1193 (best 0.1066)  270s
+  [sweep_lam0.0 s2] it  550  train cut 0.056 imb 0.156  val 0.0689 (best 0.0598)  290s
+  [sweep_lam0.5 s0] it  525  train cut 0.082 imb 0.083  val 0.1109 (best 0.1066)  284s
+  [sweep_lam0.0 s2] it  575  train cut 0.063 imb 0.183  val 0.0627 (best 0.0598)  304s
+  [sweep_lam0.5 s0] it  550  train cut 0.086 imb 0.132  val 0.1155 (best 0.1066)  299s
+  [sweep_lam0.0 s2] it  600  train cut 0.060 imb 0.236  val 0.0642 (best 0.0598)  320s
+  finished sweep_lam0.0 seed 2 (train 320s, total elapsed 2828s)
+  [sweep_lam0.5 s0] it  575  train cut 0.066 imb 0.071  val 0.1139 (best 0.1066)  313s
+  [sweep_lam0.5 s1] it   25  train cut 0.151 imb 0.287  val 0.3383 (best 0.3383)  17s
+  [sweep_lam0.5 s0] it  600  train cut 0.077 imb 0.080  val 0.1059 (best 0.1059)  330s
+  finished sweep_lam0.5 seed 0 (train 330s, total elapsed 2853s)
+  [sweep_lam0.5 s1] it   50  train cut 0.119 imb 0.129  val 0.1649 (best 0.1649)  32s
+  [sweep_lam0.5 s2] it   25  train cut 0.159 imb 0.263  val 0.3067 (best 0.3067)  14s
+  [sweep_lam0.5 s1] it   75  train cut 0.086 imb 0.134  val 0.1537 (best 0.1537)  48s
+  [sweep_lam0.5 s2] it   50  train cut 0.131 imb 0.248  val 0.2179 (best 0.2179)  30s
+  [sweep_lam0.5 s1] it  100  train cut 0.114 imb 0.125  val 0.1428 (best 0.1428)  65s
+  [sweep_lam0.5 s2] it   75  train cut 0.112 imb 0.215  val 0.1988 (best 0.1988)  46s
+  [sweep_lam0.5 s1] it  125  train cut 0.088 imb 0.081  val 0.1367 (best 0.1367)  79s
+  [sweep_lam0.5 s2] it  100  train cut 0.060 imb 0.119  val 0.1554 (best 0.1554)  60s
+  [sweep_lam0.5 s1] it  150  train cut 0.092 imb 0.083  val 0.1154 (best 0.1154)  95s
+  [sweep_lam0.5 s2] it  125  train cut 0.101 imb 0.078  val 0.1285 (best 0.1285)  75s
+  [sweep_lam0.5 s1] it  175  train cut 0.079 imb 0.082  val 0.1210 (best 0.1154)  108s
+  [sweep_lam0.5 s2] it  150  train cut 0.073 imb 0.141  val 0.1471 (best 0.1285)  87s
+  [sweep_lam0.5 s1] it  200  train cut 0.091 imb 0.082  val 0.1281 (best 0.1154)  120s
+  [sweep_lam0.5 s2] it  175  train cut 0.101 imb 0.110  val 0.1380 (best 0.1285)  100s
+  [sweep_lam0.5 s1] it  225  train cut 0.076 imb 0.104  val 0.1173 (best 0.1154)  134s
+  [sweep_lam0.5 s2] it  200  train cut 0.090 imb 0.086  val 0.1258 (best 0.1258)  113s
+  [sweep_lam0.5 s1] it  250  train cut 0.085 imb 0.071  val 0.1169 (best 0.1154)  146s
+  [sweep_lam0.5 s2] it  225  train cut 0.090 imb 0.051  val 0.1230 (best 0.1230)  130s
+  [sweep_lam0.5 s1] it  275  train cut 0.073 imb 0.117  val 0.1133 (best 0.1133)  158s
+  [sweep_lam0.5 s2] it  250  train cut 0.086 imb 0.061  val 0.1155 (best 0.1155)  143s
+  [sweep_lam0.5 s1] it  300  train cut 0.076 imb 0.060  val 0.1088 (best 0.1088)  173s
+  [sweep_lam0.5 s2] it  275  train cut 0.086 imb 0.141  val 0.1439 (best 0.1155)  156s
+  [sweep_lam0.5 s1] it  325  train cut 0.083 imb 0.050  val 0.1063 (best 0.1063)  186s
+  [sweep_lam0.5 s2] it  300  train cut 0.072 imb 0.099  val 0.1410 (best 0.1155)  168s
+  [sweep_lam0.5 s1] it  350  train cut 0.093 imb 0.068  val 0.1110 (best 0.1063)  199s
+  [sweep_lam0.5 s2] it  325  train cut 0.086 imb 0.087  val 0.1152 (best 0.1152)  181s
+  [sweep_lam0.5 s1] it  375  train cut 0.125 imb 0.051  val 0.0990 (best 0.0990)  212s
+  [sweep_lam0.5 s2] it  350  train cut 0.085 imb 0.050  val 0.1094 (best 0.1094)  194s
+  [sweep_lam0.5 s1] it  400  train cut 0.067 imb 0.084  val 0.1250 (best 0.0990)  226s
+  [sweep_lam0.5 s2] it  375  train cut 0.091 imb 0.056  val 0.1160 (best 0.1094)  206s
+  [sweep_lam0.5 s1] it  425  train cut 0.065 imb 0.057  val 0.1090 (best 0.0990)  238s
+  [sweep_lam0.5 s2] it  400  train cut 0.057 imb 0.132  val 0.1047 (best 0.1047)  221s
+  [sweep_lam0.5 s1] it  450  train cut 0.068 imb 0.056  val 0.1090 (best 0.0990)  252s
+  [sweep_lam0.5 s2] it  425  train cut 0.072 imb 0.073  val 0.1071 (best 0.1047)  236s
+  [sweep_lam0.5 s1] it  475  train cut 0.083 imb 0.068  val 0.1098 (best 0.0990)  267s
+  [sweep_lam0.5 s2] it  450  train cut 0.081 imb 0.070  val 0.1172 (best 0.1047)  251s
+  [sweep_lam0.5 s1] it  500  train cut 0.068 imb 0.101  val 0.1163 (best 0.0990)  284s
+  [sweep_lam0.5 s2] it  475  train cut 0.066 imb 0.065  val 0.1071 (best 0.1047)  268s
+  [sweep_lam0.5 s1] it  525  train cut 0.093 imb 0.043  val 0.1138 (best 0.0990)  298s
+  [sweep_lam0.5 s2] it  500  train cut 0.074 imb 0.064  val 0.1036 (best 0.1036)  283s
+  [sweep_lam0.5 s1] it  550  train cut 0.085 imb 0.067  val 0.1300 (best 0.0990)  312s
+  [sweep_lam0.5 s2] it  525  train cut 0.078 imb 0.121  val 0.1131 (best 0.1036)  296s
+  [sweep_lam0.5 s1] it  575  train cut 0.102 imb 0.077  val 0.1013 (best 0.0990)  325s
+  [sweep_lam0.5 s2] it  550  train cut 0.065 imb 0.051  val 0.1021 (best 0.1021)  309s
+  [sweep_lam0.5 s1] it  600  train cut 0.112 imb 0.055  val 0.1033 (best 0.0990)  338s
+  finished sweep_lam0.5 seed 1 (train 338s, total elapsed 3168s)
+  [sweep_lam0.5 s2] it  575  train cut 0.072 imb 0.096  val 0.1139 (best 0.1021)  323s
+  [sweep_lam2.0 s0] it   25  train cut 0.241 imb 0.102  val 0.7186 (best 0.7186)  13s
+  [sweep_lam0.5 s2] it  600  train cut 0.083 imb 0.087  val 0.1083 (best 0.1021)  338s
+  finished sweep_lam0.5 seed 2 (train 338s, total elapsed 3192s)
+  [sweep_lam2.0 s0] it   50  train cut 0.187 imb 0.094  val 0.3311 (best 0.3311)  27s
+  [sweep_lam2.0 s1] it   25  train cut 0.202 imb 0.191  val 0.7985 (best 0.7985)  16s
+  [sweep_lam2.0 s0] it   75  train cut 0.203 imb 0.064  val 0.3027 (best 0.3027)  42s
+  [sweep_lam2.0 s1] it   50  train cut 0.220 imb 0.069  val 0.2853 (best 0.2853)  30s
+  [sweep_lam2.0 s0] it  100  train cut 0.216 imb 0.052  val 0.2797 (best 0.2797)  57s
+  [sweep_lam2.0 s1] it   75  train cut 0.189 imb 0.054  val 0.3017 (best 0.2853)  44s
+  [sweep_lam2.0 s0] it  125  train cut 0.173 imb 0.040  val 0.2805 (best 0.2797)  70s
+  [sweep_lam2.0 s0] it  150  train cut 0.121 imb 0.059  val 0.2762 (best 0.2762)  82s
+  [sweep_lam2.0 s1] it  100  train cut 0.190 imb 0.048  val 0.2312 (best 0.2312)  58s
+  [sweep_lam2.0 s0] it  175  train cut 0.119 imb 0.052  val 0.2614 (best 0.2614)  96s
+  [sweep_lam2.0 s1] it  125  train cut 0.113 imb 0.058  val 0.2162 (best 0.2162)  72s
+  [sweep_lam2.0 s0] it  200  train cut 0.175 imb 0.046  val 0.2757 (best 0.2614)  110s
+  [sweep_lam2.0 s1] it  150  train cut 0.129 imb 0.042  val 0.1537 (best 0.1537)  85s
+  [sweep_lam2.0 s0] it  225  train cut 0.177 imb 0.036  val 0.2247 (best 0.2247)  122s
+  [sweep_lam2.0 s1] it  175  train cut 0.098 imb 0.036  val 0.1544 (best 0.1537)  98s
+  [sweep_lam2.0 s1] it  200  train cut 0.111 imb 0.023  val 0.1854 (best 0.1537)  110s
+  [sweep_lam2.0 s0] it  250  train cut 0.151 imb 0.021  val 0.1996 (best 0.1996)  135s
+  [sweep_lam2.0 s1] it  225  train cut 0.088 imb 0.051  val 0.1945 (best 0.1537)  124s
+  [sweep_lam2.0 s0] it  275  train cut 0.113 imb 0.031  val 0.1951 (best 0.1951)  151s
+  [sweep_lam2.0 s1] it  250  train cut 0.139 imb 0.026  val 0.1686 (best 0.1537)  136s
+  [sweep_lam2.0 s0] it  300  train cut 0.122 imb 0.030  val 0.1607 (best 0.1607)  166s
+  [sweep_lam2.0 s1] it  275  train cut 0.100 imb 0.043  val 0.1416 (best 0.1416)  148s
+  [sweep_lam2.0 s0] it  325  train cut 0.096 imb 0.024  val 0.1511 (best 0.1511)  178s
+  [sweep_lam2.0 s1] it  300  train cut 0.102 imb 0.024  val 0.1419 (best 0.1416)  162s
+  [sweep_lam2.0 s0] it  350  train cut 0.098 imb 0.036  val 0.1758 (best 0.1511)  190s
+  [sweep_lam2.0 s1] it  325  train cut 0.109 imb 0.008  val 0.1448 (best 0.1416)  176s
+  [sweep_lam2.0 s0] it  375  train cut 0.111 imb 0.028  val 0.1577 (best 0.1511)  202s
+  [sweep_lam2.0 s1] it  350  train cut 0.117 imb 0.043  val 0.1254 (best 0.1254)  188s
+  [sweep_lam2.0 s0] it  400  train cut 0.122 imb 0.025  val 0.1571 (best 0.1511)  217s
+  [sweep_lam2.0 s1] it  375  train cut 0.152 imb 0.028  val 0.1224 (best 0.1224)  202s
+  [sweep_lam2.0 s0] it  425  train cut 0.096 imb 0.033  val 0.1655 (best 0.1511)  229s
+  [sweep_lam2.0 s1] it  400  train cut 0.095 imb 0.019  val 0.1455 (best 0.1224)  215s
+  [sweep_lam2.0 s0] it  450  train cut 0.132 imb 0.032  val 0.1340 (best 0.1340)  243s
+  [sweep_lam2.0 s1] it  425  train cut 0.088 imb 0.020  val 0.1558 (best 0.1224)  229s
+  [sweep_lam2.0 s0] it  475  train cut 0.069 imb 0.036  val 0.1206 (best 0.1206)  256s
+  [sweep_lam2.0 s1] it  450  train cut 0.085 imb 0.023  val 0.1476 (best 0.1224)  243s
+  [sweep_lam2.0 s0] it  500  train cut 0.093 imb 0.037  val 0.1529 (best 0.1206)  271s
+  [sweep_lam2.0 s1] it  475  train cut 0.096 imb 0.026  val 0.1340 (best 0.1224)  258s
+  [sweep_lam2.0 s0] it  525  train cut 0.116 imb 0.030  val 0.1303 (best 0.1206)  285s
+  [sweep_lam2.0 s1] it  500  train cut 0.120 imb 0.036  val 0.1292 (best 0.1224)  274s
+  [sweep_lam2.0 s0] it  550  train cut 0.115 imb 0.033  val 0.1403 (best 0.1206)  300s
+  [sweep_lam2.0 s0] it  575  train cut 0.093 imb 0.018  val 0.1148 (best 0.1148)  313s
+  [sweep_lam2.0 s1] it  525  train cut 0.111 imb 0.024  val 0.1237 (best 0.1224)  289s
+  [sweep_lam2.0 s1] it  550  train cut 0.094 imb 0.012  val 0.1217 (best 0.1217)  304s
+  [sweep_lam2.0 s0] it  600  train cut 0.099 imb 0.014  val 0.1140 (best 0.1140)  329s
+  finished sweep_lam2.0 seed 0 (train 329s, total elapsed 3500s)
+  [sweep_lam2.0 s1] it  575  train cut 0.135 imb 0.032  val 0.1273 (best 0.1217)  318s
+  [sweep_lam2.0 s2] it   25  train cut 0.217 imb 0.128  val 0.6102 (best 0.6102)  14s
+  [sweep_lam2.0 s1] it  600  train cut 0.127 imb 0.035  val 0.1336 (best 0.1217)  332s
+  finished sweep_lam2.0 seed 1 (train 332s, total elapsed 3527s)
+  [sweep_lam2.0 s2] it   50  train cut 0.215 imb 0.073  val 0.4913 (best 0.4913)  28s
+  [sweep_lam2.0 s2] it   75  train cut 0.180 imb 0.142  val 0.5558 (best 0.4913)  42s
+  [sweep_lam2.0 s2] it  100  train cut 0.193 imb 0.030  val 0.3050 (best 0.3050)  56s
+  [sweep_lam2.0 s2] it  125  train cut 0.179 imb 0.050  val 0.2796 (best 0.2796)  69s
+  [sweep_lam2.0 s2] it  150  train cut 0.148 imb 0.048  val 0.3371 (best 0.2796)  81s
+  [sweep_lam2.0 s2] it  175  train cut 0.198 imb 0.053  val 0.3311 (best 0.2796)  94s
+  [sweep_lam2.0 s2] it  200  train cut 0.179 imb 0.039  val 0.2742 (best 0.2742)  107s
+  [sweep_lam2.0 s2] it  225  train cut 0.176 imb 0.042  val 0.2646 (best 0.2646)  123s
+  [sweep_lam2.0 s2] it  250  train cut 0.177 imb 0.045  val 0.2818 (best 0.2646)  138s
+  [sweep_lam2.0 s2] it  275  train cut 0.131 imb 0.056  val 0.2733 (best 0.2646)  150s
+  [sweep_lam2.0 s2] it  300  train cut 0.155 imb 0.036  val 0.2714 (best 0.2646)  161s
+  [sweep_lam2.0 s2] it  325  train cut 0.191 imb 0.024  val 0.2603 (best 0.2603)  175s
+  [sweep_lam2.0 s2] it  350  train cut 0.213 imb 0.036  val 0.2756 (best 0.2603)  190s
+  [sweep_lam2.0 s2] it  375  train cut 0.184 imb 0.021  val 0.2802 (best 0.2603)  202s
+  [sweep_lam2.0 s2] it  400  train cut 0.153 imb 0.021  val 0.2723 (best 0.2603)  215s
+  [sweep_lam2.0 s2] it  425  train cut 0.158 imb 0.055  val 0.2325 (best 0.2325)  229s
+  [sweep_lam2.0 s2] it  450  train cut 0.135 imb 0.020  val 0.1955 (best 0.1955)  244s
+  [sweep_lam2.0 s2] it  475  train cut 0.121 imb 0.019  val 0.1643 (best 0.1643)  259s
+  [sweep_lam2.0 s2] it  500  train cut 0.128 imb 0.020  val 0.1589 (best 0.1589)  275s
+  [sweep_lam2.0 s2] it  525  train cut 0.125 imb 0.022  val 0.1461 (best 0.1461)  287s
+  [sweep_lam2.0 s2] it  550  train cut 0.082 imb 0.031  val 0.1620 (best 0.1461)  302s
+  [sweep_lam2.0 s2] it  575  train cut 0.099 imb 0.021  val 0.1318 (best 0.1318)  315s
+  [sweep_lam2.0 s2] it  600  train cut 0.105 imb 0.035  val 0.1431 (best 0.1318)  329s
+  finished sweep_lam2.0 seed 2 (train 329s, total elapsed 3831s)
+Evaluating classical baselines ...
+Analysis written to /home/claude/gnn_rl_partitioning/results
+All done in 3840s. Results in /home/claude/gnn_rl_partitioning/results

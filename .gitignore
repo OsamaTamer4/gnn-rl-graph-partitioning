@@ -1,0 +1,13 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# Model checkpoints (regenerate with: python run_all.py)
+*.pt

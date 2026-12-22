@@ -1,0 +1,39 @@
+# Shared settings for every learned method (identical training budget for all)
+hidden: 32            # embedding width
+layers: 3             # GNN message-passing layers (ablation uses 1)
+lr: 0.0003            # PPO Adam learning rate
+gap_lr: 0.001         # GAP baseline Adam learning rate
+gap_beta: 1.0         # GAP balance-penalty weight
+eps: 0.05             # allowed imbalance: capacity = ceil((1+eps) n / k)
+lam: 1.0              # weight of imbalance in the reward
+train_ks: [2, 4]      # number of partitions sampled during training
+batch_graphs: 16      # graphs per PPO iteration
+iterations: 600       # PPO iterations  -> 9,600 training graphs per run
+n_min: 30             # training graph size range
+n_max: 60
+reward_scale: 10.0
+gamma: 1.0
+gae_lambda: 0.95
+minibatches: 4
+epochs: 3
+clip: 0.2
+vf_coef: 0.5
+ent_coef: 0.01
+max_grad_norm: 0.5
+val_every: 25
+
+seeds: [0, 1, 2, 3, 4]
+eval_set_seed: 12345
+
+# Main methods (each trained with every seed)
+methods:
+  gnn_ppo:      {policy: gnn}             # proposed GNN + RL
+  mlp_ppo:      {policy: mlp}             # RL without GNN encoder
+  gnn_ppo_1layer: {policy: gnn, layers: 1} # ablation: 1 message-passing layer
+
+# Multi-objective sensitivity: looser capacity, vary imbalance weight (k = 2)
+lambda_sweep:
+  eps: 0.30
+  lams: [0.0, 0.5, 2.0]
+  seeds: [0, 1, 2]
+  train_ks: [2]
