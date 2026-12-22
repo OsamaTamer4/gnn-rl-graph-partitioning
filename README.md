@@ -1,8 +1,5 @@
 # Project 3 — Multi-Objective Graph Partitioning Using GNN + RL
 
-**Student:** _fill in name / ID_ (individual project)
-**Course:** _fill in_  **Instructor:** _fill in_
-
 A GraphSAGE-style GNN encoder trained with PPO assigns the nodes of a graph, one at a
 time, to one of *k* partitions. The goal is to minimise the edge cut while keeping the
 partitions balanced. It is compared with classical heuristics (random, greedy, spectral,
